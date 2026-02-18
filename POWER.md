@@ -1643,3 +1643,17 @@ The Full Stack Intelligence Suite provides comprehensive guidance for building p
 - ✅ AI integration planning
 
 **Engineering excellence, delivered systematically.**
+
+
+---
+
+## License and Support
+
+This power is open-source under the MIT License.
+
+- **License:** [MIT License](https://github.com/devxkamlesh/kiro-power-fullstack-architect/blob/main/LICENSE)
+- **Repository:** [github.com/devxkamlesh/kiro-power-fullstack-architect](https://github.com/devxkamlesh/kiro-power-fullstack-architect)
+- **Issues & Support:** [GitHub Issues](https://github.com/devxkamlesh/kiro-power-fullstack-architect/issues)
+- **Author:** Kamlesh ([@devxkamlesh](https://linkedin.com/in/devxkamlesh))
+
+**Contributions welcome!** Feel free to submit issues, feature requests, or pull requests.
